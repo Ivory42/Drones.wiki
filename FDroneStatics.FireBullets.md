@@ -1,2 +1,2 @@
-### public static void FireBullets(ADronePlayer gunner, ADrone drone, ADroneWeapon weapon, FDroneSeat seat)
+### void FireBullets(ADronePlayer gunner, ADrone drone, ADroneWeapon weapon, FDroneSeat seat)
 -
