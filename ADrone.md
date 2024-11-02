@@ -27,7 +27,6 @@ The drone methodmap wraps around the core entity that handles the drone. Drones 
 
 ## Methods
 * [GetComponents](https://github.com/Ivory42/Drones/wiki/ADrone.GetComponents)
-* [SetComponents](https://github.com/Ivory42/Drones/wiki/ADrone.SetComponents)
 * [GetDisplayName](https://github.com/Ivory42/Drones/wiki/ADrone.GetDisplayName)
 * [GetInternalName](https://github.com/Ivory42/Drones/wiki/ADrone.GetInternalName)
 * [GetConfig](https://github.com/Ivory42/Drones/wiki/ADrone.GetConfig)
