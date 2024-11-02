@@ -5,6 +5,8 @@
 * [ADroneWeapon](https://github.com/Ivory42/Drones/wiki/ADroneWeapon)
 * [ADroneProjectileWeapon](https://github.com/Ivory42/Drones/wiki/ADroneProjectileWeapon)
 * [ADronePlayer](https://github.com/Ivory42/Drones/wiki/ADronePlayer)
+* [SDroneStruct](https://github.com/Ivory42/Drones/wiki/SDroneStruct)
+* [FDroneAI](https://github.com/Ivory42/Drones/wiki/FDroneAI)
 
 ## Natives
 * FDroneStatics
