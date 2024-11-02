@@ -7,6 +7,7 @@
 * [ADronePlayer](https://github.com/Ivory42/Drones/wiki/ADronePlayer)
 * [SDroneStruct](https://github.com/Ivory42/Drones/wiki/SDroneStruct)
 * [FDroneAI](https://github.com/Ivory42/Drones/wiki/FDroneAI)
+* [FDroneSeat](https://github.com/Ivory42/Drones/wiki/FDroneSeat)
 
 ## Natives
 * FDroneStatics
