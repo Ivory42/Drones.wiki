@@ -1,8 +1,8 @@
 # Custom Drones Documentation for 2.0
 
-## Drone Properties
-
-## Weapon Properties
+## Methodmaps
+* [ADrone](https://github.com/Ivory42/Drones/wiki/ADrone)
+* 
 
 ## Natives
 
