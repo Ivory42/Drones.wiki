@@ -1,6 +1,8 @@
 # ADrone Methodmap
 The drone methodmap wraps around the core entity that handles the drone. Drones hold seats and weapons that determine their functionality, each having their own sub properties that can be modified.
 
+This methodmap is automatically closed when the drone is removed. Do not manually close this handle.
+
 ## Properties
 ### General Properties
 * `bool CanMove` - If true, allows this drone to move from player input. Drone cannot move from player input when set to false.
