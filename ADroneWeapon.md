@@ -20,3 +20,6 @@ This handle is automatically closed and freed upon the owning drone being remove
 * `float MaxYaw` - Max yaw angle this weapon can fire at, relative to the drone.
 * `bool Fixed` - If true, this weapon model does not rotate.
 * `int ProjPerShot` - Number of projectiles fired by this weapon. Works with bullets and other projectiles.
+
+## Related
+* [ADroneProjectileWeapon](https://github.com/Ivory42/Drones/wiki/ADroneProjectileWeapon)
